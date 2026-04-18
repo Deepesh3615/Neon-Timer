@@ -1,0 +1,5 @@
+-keep class com.velocitytimer.app.data.model.** { *; }
+-keep class com.velocitytimer.app.data.db.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn kotlinx.coroutines.**

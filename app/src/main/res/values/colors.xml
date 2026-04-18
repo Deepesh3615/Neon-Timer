@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- True AMOLED black -->
+    <color name="black">#FF000000</color>
+    <color name="surface">#FF0A0A0F</color>
+
+    <!-- Neon Cyan -->
+    <color name="cyan_glow">#FF00E5FF</color>
+
+    <!-- LED colours -->
+    <color name="led_green">#FF00FF66</color>
+    <color name="led_red">#FFFF3232</color>
+    <color name="led_amber">#FFFFB400</color>
+    <color name="led_blue">#FF508CFF</color>
+    <color name="led_white">#FFFFFFFF</color>
+
+    <!-- System bars -->
+    <color name="status_bar">#FF000000</color>
+    <color name="nav_bar">#FF000000</color>
+</resources>
